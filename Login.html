@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN</title>
+    <style>
+        body{
+            background: greenyellow;
+            font-family: Arial;
+            font-size: xx-large;
+            font-weight: bold;
+            text-align: center;
+
+        }
+        button{
+            background: blue;
+            font-family: Arial;
+            font-size: xx-large;
+            font-weight: bold;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <h1>LOGIN FORM</h1>
+    <form action="HOSSY.html">
+        <label>Username</label>
+        <input type="text" id="username" placeholder="username" required>
+        <br><br>
+        <label>Password</label>
+        <input type="number" id="password" placeholder="password" required>
+        <br><br>
+        <button type="submit">✅LOGIN</button>
+        <br><br>
+    </form>
+    <script>
+        function login(){
+            let username = Document.getElementById("username").value;
+            let password = Document.getElementById("password").value;
+
+            if (username === "wekesa" && password === "123456"){
+                 Document.getElementById("message").innerHTML = "Login Successfully";
+
+                } else{
+                     Document.getElementById("message").innerHTML = "wrong username or password";
+
+                }
+
+
+        }
+    </script>
+</body>
+</html>

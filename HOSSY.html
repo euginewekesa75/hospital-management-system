@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOSSY</title>
+        
+        <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body{
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+        }
+        header{
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        header h1{
+            font-size: 32px;
+            margin-bottom: 5px;
+        }
+        header p{
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        nav{
+            background: rgba(0, 0, 0, 0.8);
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0;
+        }
+        nav a{
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            font-weight: 600;
+            transition: all 0.3s;
+            flex: 1;
+            text-align: center;
+            border-right: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        nav a:last-child {
+            border-right: none;
+        }
+        nav a:hover{
+            background: #667eea;
+            transform: translateY(-2px);
+        }
+        .container{
+            padding: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .showPage h2{
+            color: #333;
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 30px;
+        }
+        cards{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            justify-content: center;
+        }
+        .card{
+            background: white;
+            width: 280px;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: all 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+        .card h3{
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+        .card p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+        footer{
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+        footer p {
+            margin: 5px 0;
+            font-size: 13px;
+        }
+        .page{
+            display: none;
+        }
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+            }
+            nav a {
+                border-right: none;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            }
+            .card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🏥 MEDICAL TRAINING SYSTEM</h1>
+        
+    </header>
+
+    <nav>
+        <a href="Login.html">Login</a>
+        <a href="HOSSY.html"> Dashboard</a>
+        <a href="Patients.html"> Patients</a>
+        <a href="Doctors.html"> Doctors</a>
+        <a href="Appointments.html"> Appointments</a>
+        <a href="Billing.html"> Billing</a>
+        <a href="Login.html"></a>
+    </nav>
+
+    <div class="showPage">
+        <h2>DASHBOARD</h2>
+        <br>
+        <div class="cards">
+            <div class="card">
+                <h3>Patients</h3>
+                <p>Manage Patient Records.</p>
+            </div>
+            <div class="card">
+                <h3>Doctors</h3>
+                <p>Manage Doctors Information.</p>
+            </div>
+            <div class="card">
+                <h3>Appointments</h3>
+                <p>Schedule Appointments.</p>
+            </div>
+            <div class="card">
+                <h3>Billing</h3>
+                <p>Manage Hospital Billing.</p>
+            </div>
+
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2026 Hospital Management System</p>
+        <p>CREATED BY EUGGYCYBERTECH</p>
+    </footer>
+    <script>
+        function Login() {
+
+    var User = Document.getElementById("username").value;
+    var pass = Document.getElementById("Password").value;
+
+    // fixed login details
+    if(user == "admin" && pass == "1234"){
+    Document.getElementById("LoginBox").style.display = "none";
+    Document.getElementById("DASHBOARD").style.display = "block";
+        }
+        else{
+        Document.getElementById("error").innerText = "Wrong username or password";
+        }
+        }
+
+
+
+    </script>
+</body>
+</html>
